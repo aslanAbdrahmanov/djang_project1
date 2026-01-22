@@ -1,13 +1,15 @@
 .styled {
+  margin-left: 1350px;
   border: 0;
   line-height: 2.5;
   padding: 0 20px;
-  font-size: 1rem;
+  font-size: 14px;
   text-align: center;
   color: white;
   text-shadow: 1px 1px 1px black;
   border-radius: 10px;
   background-color: tomato;
+
   background-image: linear-gradient(
     to top left,
     rgb(0 0 0 / 0.2),
@@ -27,4 +29,4 @@
   box-shadow:
     inset -2px -2px 3px rgb(255 255 255 / 0.6),
     inset 2px 2px 3px rgb(0 0 0 / 0.6);
-}
+} 

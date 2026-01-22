@@ -1,10 +1,19 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>two_page</title>
+    <meta  charset="UTF-8">
+    <title>blog</title>
+    <link rel="stylesheet" href="{% static 'two_page.css' %}">
 </head>
 <body>
-<h1>Hello World</h1>
 </body>
 </html>
+
+<button
+  class="favorite styled2"
+  type="button"
+  onclick="window.location.href='http://127.0.0.1:8000'"
+>
+  close
+</button>
